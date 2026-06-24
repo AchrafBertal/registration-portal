@@ -1,0 +1,125 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background-color: #f4f7f6;
+  color: #333;
+}
+.container {
+  background-color: #fff;
+  padding: 30px 40px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  max-width: 700px;
+  margin: 30px auto;
+}
+h1,
+h2,
+h3 {
+  color: #0056b3;
+}
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+h2 {
+  border-bottom: 2px solid #007bff;
+  padding-bottom: 10px;
+  margin-top: 30px;
+}
+.messages-accueil {
+  margin-bottom: 30px;
+  padding: 20px;
+  background-color: #e9f7ff;
+  border-left: 5px solid #007bff;
+  border-radius: 5px;
+}
+.messages-accueil h3 {
+  margin-top: 0;
+  color: #0056b3;
+}
+.messages-accueil p {
+  line-height: 1.6;
+}
+label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="number"],
+select,
+input[type="file"] {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  font-size: 1em;
+}
+input[type="file"] {
+  padding: 5px;
+}
+input.readonly {
+  background-color: #e9ecef;
+  cursor: not-allowed;
+}
+button[type="submit"] {
+  background-color: #28a745;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1.1em;
+  margin-top: 25px;
+  width: 100%;
+  transition: background-color 0.3s ease;
+}
+button[type="submit"]:hover {
+  background-color: #218838;
+}
+.session-message {
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+  text-align: center;
+}
+.error-message {
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+.success-message {
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+.field-error-message {
+  color: red;
+  font-size: 0.85em;
+  display: block;
+  margin-top: 2px;
+  margin-bottom: 10px;
+}
+.btn-verifier-statut {
+  display: block;
+  width: fit-content;
+  margin: 20px auto;
+  padding: 10px 20px;
+  background-color: #17a2b8;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  text-align: center;
+}
+.btn-verifier-statut:hover {
+  background-color: #138496;
+}
+small {
+  color: #6c757d;
+  font-size: 0.9em;
+}
